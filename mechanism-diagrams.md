@@ -1,0 +1,1 @@
+![mechanism diagrams](https://files.oaiusercontent.com/file-dZy2D5c0RCOE6MsRV75YyK9V?se=2024-10-25T16%3A55%3A36Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D299%2C%20immutable%2C%20private&rscd=attachment%3B%20filename%3Dimage.png&sig=di/JX0jBqjB%2B56mkXldYV32grYIZGcW8ojKamSatqIY%3D)
