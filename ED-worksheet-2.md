@@ -17,8 +17,8 @@
 | 12     | Emergency stop buttons for quick shutdown                       | Need features like secure locking unless the lid is properly closed        |
 | 13     | Attractive design                                               | User interface                                                            |
 | 14     | Adjustable speed settings                                       | Reliable warranty regarding repairs or replacements                        |
-| 15     | Ensuring material is correctly positioned relative to the wheel | Material removal efficiency                                                |
-| 16     | Depth of cut adjustment                                         | Designs effective cooling systems to prevent overheating                   |
-| 17     | Removing accumulated waste environmentally and efficiently      | Incorporates sustainable design practices                                  |
-| 18     | Regular upkeep of the machine to ensure longevity               | Testing and validation                                                     |
-| 19     | Lightweight or mobile designs for easy relocation               | Provides comprehensive manuals and technical support for users             |
+|                                                                         | Material removal efficiency                                                |
+|                                                                          | Designs effective cooling systems to prevent overheating                   |
+|                                                                          | Incorporates sustainable design practices                                  |
+|                                                                          | Testing and validation                                                     |
+|                                                                          | Provides comprehensive manuals and technical support for users             |
